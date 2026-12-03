@@ -1,0 +1,7 @@
+.vscode
+75ft_cable
+100m_cable
+csv_files/*
+.clangd
+*.root
+*.code-workspace
